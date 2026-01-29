@@ -32,8 +32,8 @@ export default function Testimonials() {
   return (
     <section className="pb-20">
       <div className="maxW bg-[#224F42] rounded-xl">
-        <article className="py-20 px-10">
-          <h2 className="text-3xl font-Opensans tracking-wider text-white uppercase max-w-[580px] text-center mx-auto">
+        <article className="py-20 lg:px-10">
+          <h2 className="text-3xl font-Opensans tracking-wider text-white uppercase text-center mx-auto  lg:max-w-[580px]">
             O que minhas pacientes dizem sobre{" "}
             <span className="font-Charm text-[#dcebb6]">meu atendimento</span>?
           </h2>

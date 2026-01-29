@@ -4,18 +4,18 @@ export default function About() {
   return (
     <>
       <section className="pb-20">
-        <div className="maxW flex justify-center gap-20 items-center">
+        <div className="maxW flex flex-col-reverse justify-center gap-20 items-center lg:flex-row">
           <article className="lg:w-1/2 flex justify-end">
             <img className="rounded-xl lg:w-[60%]" src="/about.png" alt="" />
           </article>
 
           <article className="lg:w-1/2 flex flex-col justify-start">
-            <h2 className="text-3xl font-Opensans tracking-wider uppercase ">
+            <h2 className="text-3xl font-Opensans tracking-wider uppercase text-center lg:text-left ">
               Quem é{" "}
               <span className="font-Charm text-[#476B5F]">Juliana Facheti</span>
               ?
             </h2>
-            <p className="mt-6 lg:max-w-[480px]">
+            <p className="mt-6 text-center lg:text-left lg:max-w-[480px]">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
               eos{" "}
               <span className="font-semibold">
@@ -23,7 +23,7 @@ export default function About() {
               </span>{" "}
               impedit?
             </p>
-            <p className="mt-2 lg:max-w-[480px]">
+            <p className="mt-2 text-center lg:text-left lg:max-w-[480px]">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
               eos{" "}
               <span className="font-semibold">
@@ -31,7 +31,7 @@ export default function About() {
               </span>{" "}
               impedit?
             </p>
-            <p className="mt-2 lg:max-w-[480px]">
+            <p className="mt-2 text-center lg:text-left lg:max-w-[480px]">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque
               eos corporis quis tempora reiciendis error voluptas blanditiis
               asperiores accusantium expedita.

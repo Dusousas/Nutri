@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Roboto, Charm, Open_Sans } from "next/font/google";
 import "./globals.css";
+import Footer from "@/components/Footer";
 
 // Fonte para textos principais (leitura)
 const openSans = Open_Sans({
@@ -40,6 +41,7 @@ export default function RootLayout({
         className={`${openSans.variable} ${roboto.variable} ${charm.variable} antialiased`}
       >
         {children}
+        <Footer/> 
       </body>
     </html>
   );
