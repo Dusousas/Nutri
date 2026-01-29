@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Fontes */
+  --font-Roboto: var(--font-roboto);
+  --font-Charm: var(--font-charm);
+  --font-Opensans: var(--font-open-sans);
+}
+
+body {
+  background: #f0f9ea;
+  color: var(--foreground);
+  font-family: var(--font-Roboto);
+  overflow-x: hidden;
+}
+
+.maxW {
+  max-width: 1520px;
+  margin: 0 auto;
+  /* padding: 0 2%; */
+}
+
+p{
+  font-family: var(--font-Roboto);
+}
